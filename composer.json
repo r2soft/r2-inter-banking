@@ -1,0 +1,18 @@
+{
+    "name": "r2soft/inter-banking",
+    "description": "Cliente PHP da API Banking v2 do Banco Inter: extrato enriquecido e saldo, com mTLS em memória.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["inter", "banco inter", "extrato", "pix", "api"],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": { "psr-4": { "R2soft\\InterBanking\\": "src/" } },
+    "autoload-dev": { "psr-4": { "R2soft\\InterBanking\\Tests\\": "tests/" } },
+    "config": { "platform": { "php": "8.1.0" }, "sort-packages": true }
+}
