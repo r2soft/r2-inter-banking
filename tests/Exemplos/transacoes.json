@@ -1,0 +1,9 @@
+[
+  {"idTransacao":"ID-FICT-0001","dataInclusao":"2026-03-10 14:02:11.000","dataTransacao":"2026-03-10","dataEfetivacao":"2026-03-10","numeroDocumento":"DEF1234","tipoTransacao":"PIX","tipoOperacao":"D","valor":"150.75","titulo":"Pix enviado ","descricao":"Maria Exemplo",
+   "detalhes":{"tipoDetalhe":"COMPLETE","endToEndId":"E00000000202603101402abcDEF12345","descricaoPix":"Aluguel de março","nomeRecebedor":"Maria Exemplo","cpfCnpjRecebedor":"123.456.789-09","chavePixRecebedor":"maria@exemplo.test","nomeEmpresaRecebedor":"BANCO FICTICIO","agenciaRecebedor":"0001","contaBancariaRecebedor":"99999","nomePagador":"Empresa Exemplo Ltda","cpfCnpjPagador":"11.222.333/0001-81","nomeEmpresaPagador":"Banco Inter","txId":null,"origemMovimentacao":"","codigoSolicitacao":""}},
+  {"idTransacao":"ID-FICT-0002","dataInclusao":"2026-03-10 09:00:00.000","dataTransacao":"2026-03-10","tipoTransacao":"PIX","tipoOperacao":"C","valor":"2500.0","titulo":"Pix recebido","descricao":"Intermediadora Exemplo S.A.",
+   "detalhes":{"tipoDetalhe":"COMPLETE","endToEndId":"E11111111202603100900ghiJKL67890","descricaoPix":"","nomePagador":"Intermediadora Exemplo S.A.","cpfCnpjPagador":"44555666000177","nomeEmpresaPagador":"BANCO FICTICIO 2","txId":""}},
+  {"idTransacao":"ID-FICT-0003","dataInclusao":"2026-03-11 10:15:02.000","dataTransacao":"2026-03-11","tipoTransacao":"PAGAMENTO","tipoOperacao":"D","valor":"89.9","titulo":"Pagamento de Título","descricao":"PROVEDOR EXEMPLO",
+   "detalhes":{"tipoDetalhe":"COMPLETE","codBarras":"00000000000000000000000000000000000000000000","linhaDigitavel":"00000000000000000000000000000000000000000000000","nomeDestinatario":"Provedor Exemplo","cpfCnpj":"98.765.432/0001-10","detalheDescricao":"Internet de março","hora":"10:15:01"}},
+  {"idTransacao":"ID-FICT-0004","dataInclusao":"2026-03-12","tipoTransacao":"TARIFA","tipoOperacao":"D","valor":"5","titulo":"Tarifa","descricao":""}
+]
