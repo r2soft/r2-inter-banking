@@ -1,15 +1,19 @@
 stages: [test]
+
+# O runner usa executor shell: a versão do PHP vem do docker run em ci/testes.sh.
 .teste: &teste
   stage: test
-  before_script:
-    - apt-get update -qq && apt-get install -y -qq git unzip > /dev/null
-    - curl -sS https://getcomposer.org/installer | php -- --quiet --install-dir=/usr/local/bin --filename=composer
-    - composer install -q --no-progress
-  script:
-    - vendor/bin/phpunit
+  cache:
+    key: composer
+    paths:
+      - cache/composer
+
 php81:
   <<: *teste
-  image: php:8.1-cli
+  script:
+    - bash ci/testes.sh 8.1
+
 php85:
   <<: *teste
-  image: php:8.5-cli
+  script:
+    - bash ci/testes.sh 8.5
